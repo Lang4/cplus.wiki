@@ -22,5 +22,5 @@
 
 ### 使用范例
 
-*[如何扩展](www.baidu.com)
-*[编写脚本]()
+* [如何扩展](https://github.com/Lang4/cplus/wiki/CPLUS扩展)
+* [编写脚本](https://github.com/Lang4/cplus/wiki/脚本范例)
