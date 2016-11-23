@@ -20,3 +20,7 @@
 * tinyxml2.h
 * tinyxml2.cpp 
 
+### 使用范例
+
+*[如何扩展](www.baidu.com)
+*[编写脚本]()
