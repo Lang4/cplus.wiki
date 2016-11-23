@@ -32,9 +32,9 @@ LANG_SCRIPT(NPCLIB)
 ### C++ 调用Lang脚本
 
 ```cc
-theLang.readFromFile("test.ai");
-	Args args;
-	SceneNpc *npc = new SceneNpc();
-	args.add("o",npc);
-	theLang.exec("start",&args);
+   theLang.readFromFile("test.ai");
+	   Args args;
+	   SceneNpc *npc = new SceneNpc();
+	   args.add("o",npc);
+   	theLang.exec("start",&args);
 ```
